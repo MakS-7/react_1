@@ -1,4 +1,7 @@
 .App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   text-align: center;
 }
 
@@ -38,6 +41,7 @@
 }
 
 .app {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem 1rem;
@@ -51,11 +55,12 @@
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 1.5rem;
 }
 
 .card {
+    min-width: 0;
     background: #fff;
     border-radius: 12px;
     padding: 1.5rem;

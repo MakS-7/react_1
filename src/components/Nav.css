@@ -1,7 +1,9 @@
 ﻿nav ul {
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
+    row-gap: 0.5rem;
     background-color:#383c44;
     color: white;
     margin: 0;
